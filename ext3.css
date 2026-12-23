@@ -1,0 +1,15 @@
+
+
+p{
+    text-align: center;
+    color: aquamarine;
+    background-color: darkgreen;
+    line-height: 50px;
+    text-transform: capitalize;
+}
+#h3{text-align: center;
+text-decoration:  blue wavy underline;}
+a{text-decoration: none;}
+#h1{font-weight:normal ;}
+#h2{font-weight: bold;
+font-size: 25px;}
